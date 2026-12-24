@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 [project]
 name = "credential-manager-mcp"
-version = "1.0.5"
+version = "1.0.6"
 readme = "README.md"
 description = "MCP server for credential manager. Features issue credential, verify credential, revoke credential. From MEOK AI Labs."
 license = {file = "LICENSE"}
@@ -25,8 +25,8 @@ packages = ["."]
 only-include = ["server.py", "auth_middleware.py", "persistence.py"]
 
 [project.scripts]
-credential-manager-mcp = "server:main"
-credential_manager_mcp = "server:main"
+credential-manager-mcp = "credential_manager_mcp.server:main"
+credential_manager_mcp = "credential_manager_mcp.server:main"
 
 [tool.pytest.ini_options]
 asyncio_mode = "auto"
@@ -46,3 +46,6 @@ warn_return_any = true
 warn_unused_Configs = true
 disallow_untyped_defs = true
 
+
+[tool.setuptools]
+packages = ["credential_manager_mcp"]

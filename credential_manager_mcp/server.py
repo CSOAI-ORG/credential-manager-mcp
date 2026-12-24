@@ -5,8 +5,8 @@ import urllib.error as _meter_urlerr
 Credential Manager MCP — MEOK AI Labs. Verifiable credential issuance, verification, and revocation."""
 
 import sys, os
-from auth_middleware import check_access
-from persistence import ServerStore
+from .auth_middleware import check_access
+from .persistence import ServerStore
 
 import json, hashlib, time, hmac
 from datetime import datetime, timezone, timedelta
